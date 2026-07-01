@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Private Limited</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0a0a0a;
+    color:white;
+}
+
+/* HEADER */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#111;
+    box-shadow:0 0 20px rgba(255,255,255,0.1);
+}
+
+/* LOGO */
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    border:2px solid white;
+}
+
+.logo h1{
+    font-size:22px;
+    letter-spacing:2px;
+}
+
+.logo span{
+    font-size:12px;
+    color:#aaa;
+}
+
+/* MENU */
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00ffd5;
+}
+
+/* HERO */
+.hero{
+    height:85vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:radial-gradient(circle,#1a1a1a,#000);
+}
+
+.hero img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:4px solid white;
+    margin-bottom:20px;
+    box-shadow:0 0 30px rgba(255,255,255,0.2);
+}
+
+.hero h2{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    width:60%;
+    color:#bbb;
+    line-height:28px;
+}
+
+button{
+    margin-top:25px;
+    padding:12px 30px;
+    border:none;
+    background:#00ffd5;
+    color:black;
+    font-weight:bold;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:white;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+    color:#777;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="ram.jpeg" alt="Logo">
+        <div>
+            <h1>PRIVATE LIMITED</h1>
+            <span>Business & Innovation</span>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <img src="ram.jpeg" alt="Main Logo">
+
+    <h2>Welcome to Private Limited</h2>
+
+    <p>
+        We deliver modern business solutions with innovation, trust, and quality.
+        Our mission is to build strong digital presence and powerful services.
+    </p>
+
+    <button>Get Started</button>
+</section>
+
+<footer>
+    © 2026 Private Limited | All Rights Reserved
+</footer>
+
+</body>
+</html>
